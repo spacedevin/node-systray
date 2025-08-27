@@ -1,0 +1,8 @@
+{
+  "out": "./docs",
+  "name": "Enhanced Node.js System Tray",
+  "theme": "default",
+  "readme": "./README.md",
+  "tsconfig": "./tsconfig.json",
+  "skipErrorChecking": true
+}
